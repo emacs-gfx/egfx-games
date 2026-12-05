@@ -5,7 +5,6 @@
     "tests",
     "../../packages/egfx",
     "../../packages/egfx-wgpu",
-    "../../packages/egfx-audio",
-    "../../packages/egfx-game"
+    "../../packages/egfx-audio"
   ]
 }
